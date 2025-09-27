@@ -1,0 +1,195 @@
+.contact-maincontainer {
+  height: 100vh;
+  width: 100%;
+  border: solid 1px #ffff;
+  background: #fafafa;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.contact-subcontainer {
+  margin-top: 71px;
+  height: 89vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+  gap: 50px;
+}
+/* From Uiverse.io by somshri16 */
+.contact-form {
+  animation: aboutdropBounce 1s ease-out;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 800px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.message {
+  color: rgba(88, 87, 87, 0.822);
+  font-size: 14px;
+}
+
+.flex {
+  display: flex;
+  width: 100%;
+  gap: 6px;
+}
+
+.form label {
+  position: relative;
+}
+.form input {
+  width: 800px;
+}
+
+.form label .input {
+  width: 100%;
+  padding: 10px 10px 20px 10px;
+  outline: 0;
+  border: 1px solid rgba(105, 105, 105, 0.397);
+  border-radius: 5px;
+}
+
+.form label .input + span {
+  position: absolute;
+  left: 10px;
+  top: 15px;
+  color: grey;
+  font-size: 0.9em;
+  cursor: text;
+  transition: 0.3s ease;
+}
+
+.form label .input:placeholder-shown + span {
+  top: 15px;
+  font-size: 0.9em;
+}
+
+.form label .input:focus + span,
+.form label .input:valid + span {
+  top: 30px;
+  font-size: 0.7em;
+  font-weight: 600;
+}
+
+.form label .input:valid + span {
+  color: green;
+}
+
+.input01 {
+  width: 100%;
+  padding: 10px 10px 20px 10px;
+  outline: 0;
+  border: 1px solid rgba(105, 105, 105, 0.397);
+  border-radius: 5px;
+}
+
+.form label .input01 + span {
+  position: absolute;
+  left: 10px;
+  top: 50px;
+  color: grey;
+  font-size: 0.9em;
+  cursor: text;
+  transition: 0.3s ease;
+}
+.conatct-pic img {
+  filter: drop-shadow(8px 8px 15px rgba(0, 0, 0, 0.6));
+}
+.contact-seperate {
+  margin-top: -30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.form label .input01:placeholder-shown + span {
+  top: 40px;
+  font-size: 0.9em;
+}
+
+.form label .input01:focus + span,
+.form label .input01:valid + span {
+  top: 50px;
+  font-size: 0.7em;
+  font-weight: 600;
+}
+
+.form label .input01:valid + span {
+  color: green;
+}
+.contact-submit {
+  width: 380px;
+  height: 40px;
+  border: solid 1px rgb(211, 205, 205);
+  font-size: 18px;
+  cursor: pointer;
+}
+.animate .conatct-pic {
+  animation: dropBounce 1.5s ease-out;
+}
+
+@keyframes dropBounce {
+  0% {
+    opacity: 0;
+    transform: translateY(-200px);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+  75% {
+    transform: translateY(-20px);
+  }
+  85% {
+    transform: translateY(0px);
+  }
+  92% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+.animate .form {
+  animation: aboutdropBounce 1s ease-out;
+}
+@keyframes aboutdropBounce {
+  0% {
+    opacity: 0;
+    transform: translatex(-200px);
+  }
+  60% {
+    opacity: 1;
+    transform: translatex(0px);
+  }
+  75% {
+    transform: translatex(-20px);
+  }
+  85% {
+    transform: translatex(0px);
+  }
+  92% {
+    transform: translatex(-10px);
+  }
+  100% {
+    transform: translatex(0px);
+  }
+}
+
+@media (max-width: 480px) {
+  .conatct-pic {
+    display: none;
+  }
+  .contact-maincontainer {
+    padding: 0;
+  }
+}
